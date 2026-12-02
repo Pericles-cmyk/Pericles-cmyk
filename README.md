@@ -6,7 +6,7 @@
 
 **Carllesson Pericles · Full Stack Developer**
 
-[![Website](https://img.shields.io/badge/PericlesDev.com.br-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://periclesdev.com.br)
+[![Website](https://img.shields.io/badge/www.PericlesDev.com.br-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.periclesdev.com.br)
 [![GitHub](https://img.shields.io/badge/GitHub-Pericles--cmyk-181717?style=for-the-badge&logo=github)](https://github.com/Pericles-cmyk)
 
 </div>
